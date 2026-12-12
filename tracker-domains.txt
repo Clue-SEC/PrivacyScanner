@@ -1,0 +1,99 @@
+# Known tracking / telemetry services used by Scan-Connections.ps1. Edit freely.
+#   domain  Category     the domain and all its subdomains   (* matches any text)
+#   !domain              never flag this domain on a name guess alone
+# A listed domain is reported with High confidence.
+
+# --- Windows / Microsoft telemetry
+events.data.microsoft.com            Telemetry
+vortex.data.microsoft.com            Telemetry
+vortex-win.data.microsoft.com        Telemetry
+settings-win.data.microsoft.com      Telemetry
+telemetry.microsoft.com              Telemetry
+watson.microsoft.com                 Crash reports
+telecommand.telemetry.microsoft.com  Telemetry
+events.data.msn.com                  Telemetry
+onedscolprd*.cloudapp.azure.com      Telemetry
+applicationinsights.azure.com        App analytics
+dc.services.visualstudio.com         App analytics
+appcenter.ms                         App analytics
+clarity.ms                           Web analytics
+bat.bing.com                         Advertising
+ads.msn.com                          Advertising
+adnxs.com                            Advertising
+
+# --- Google
+google-analytics.com                 Web analytics
+analytics.google.com                 Web analytics
+googletagmanager.com                 Web analytics
+app-measurement.com                  App analytics
+crashlytics.com                      Crash reports
+crashlyticsreports-pa.googleapis.com Crash reports
+doubleclick.net                      Advertising
+googlesyndication.com                Advertising
+googleadservices.com                 Advertising
+googletagservices.com                Advertising
+adservice.google.com                 Advertising
+
+# --- Analytics
+mixpanel.com                         App analytics
+amplitude.com                        App analytics
+segment.io                           App analytics
+segment.com                          App analytics
+hotjar.com                           Web analytics
+hotjar.io                            Web analytics
+fullstory.com                        Web analytics
+mouseflow.com                        Web analytics
+heap.io                              App analytics
+heapanalytics.com                    App analytics
+posthog.com                          App analytics
+statsigapi.net                       App analytics
+chartbeat.com                        Web analytics
+chartbeat.net                        Web analytics
+scorecardresearch.com                Web analytics
+quantserve.com                       Web analytics
+omtrdc.net                           Web analytics
+2o7.net                              Web analytics
+demdex.net                           Web analytics
+mc.yandex.ru                         Web analytics
+appsflyer.com                        App analytics
+appsflyersdk.com                     App analytics
+adjust.com                           App analytics
+branch.io                            App analytics
+kochava.com                          App analytics
+singular.net                         App analytics
+flurry.com                           App analytics
+
+# --- Crash and performance reporting
+sentry.io                            Crash reports
+bugsnag.com                          Crash reports
+newrelic.com                         App monitoring
+nr-data.net                          App monitoring
+datadoghq.com                        App monitoring
+datadoghq.eu                         App monitoring
+browser-intake-*.com                 App monitoring
+
+# --- Advertising
+connect.facebook.net                 Advertising
+an.facebook.com                      Advertising
+pixel.facebook.com                   Advertising
+ads.linkedin.com                     Advertising
+analytics.tiktok.com                 Advertising
+ads-twitter.com                      Advertising
+criteo.com                           Advertising
+criteo.net                           Advertising
+taboola.com                          Advertising
+outbrain.com                         Advertising
+rubiconproject.com                   Advertising
+pubmatic.com                         Advertising
+openx.net                            Advertising
+casalemedia.com                      Advertising
+adsrvr.org                           Advertising
+amazon-adsystem.com                  Advertising
+applovin.com                         Advertising
+unityads.unity3d.com                 Advertising
+moatads.com                          Advertising
+adform.net                           Advertising
+
+# --- Names that look like tracking but are not
+!githubstatus.com
+!statuspage.io
